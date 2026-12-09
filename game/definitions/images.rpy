@@ -43,36 +43,36 @@ init python:
     ## ---------- СПРАЙТЫ (инвентаризация 1.1 + дефициты 1.2) ----------
 
     ## Ариэн
-    renpy.image("arien serious",  ph_sp("АРИЭН\nсерьёзная", "#7fae8e"))
-    renpy.image("arien closed",   ph_sp("АРИЭН\nзакрытые глаза", "#7fae8e"))
-    renpy.image("arien surprise", ph_sp("АРИЭН\nудивление", "#7fae8e"))
+    renpy.image("arien serious",  "images/sprites/arien_serious.png")
+    renpy.image("arien closed",   "images/sprites/arien_closed.png")
+    renpy.image("arien surprise", "images/sprites/arien_surprise.png")
 
-    ## Морвена — истинная форма
-    renpy.image("morv lazy",    ph_sp("МОРВЕНА\nлениво-задумчивая", "#9a6fae"))
-    renpy.image("morv serious", ph_sp("МОРВЕНА\nсерьёзная", "#9a6fae"))
-    renpy.image("morv strict",  ph_sp("МОРВЕНА\nстрогая", "#9a6fae"))
-    renpy.image("morv seam",    ph_sp("МОРВЕНА\n«шов на спокойствии»", "#8a5fae"))
+    ## Морвена — истинная форма (арт: morv_serious переиспользуется для «шва»)
+    renpy.image("morv lazy",    "images/sprites/morv_lazy.png")
+    renpy.image("morv serious", "images/sprites/morv_serious.png")
+    renpy.image("morv strict",  "images/sprites/morv_strict.png")
+    renpy.image("morv seam",    "images/sprites/morv_serious.png")
 
     ## Морвена — гостевая «Мира»
-    renpy.image("mira soft", ph_sp("МИРА\nкруглые очки", "#c2a07a"))
-    renpy.image("mira dark", ph_sp("МИРА\nсолнечные очки", "#c2a07a"))
+    renpy.image("mira soft", "images/sprites/mira_soft.png")
+    renpy.image("mira dark", "images/sprites/mira_dark.png")
 
     ## Рута
-    renpy.image("ruta plain",  ph_sp("РУТА\nдеревенская", "#d98a5a"))
-    renpy.image("ruta fest",   ph_sp("РУТА\nнарядная (шляпа с пером)", "#d98a5a"))
-    renpy.image("ruta knight", ph_sp("РОЗАМУНДА\nрыцарская — задумчивая", "#c46a3a"))
-    renpy.image("ruta glad",   ph_sp("РОЗАМУНДА\nрыцарская — довольная", "#c46a3a"))
+    renpy.image("ruta plain",  "images/sprites/ruta_plain.png")
+    renpy.image("ruta fest",   "images/sprites/ruta_fest.png")
+    renpy.image("ruta knight", "images/sprites/ruta_knight.png")
+    renpy.image("ruta glad",   "images/sprites/ruta_glad.png")
 
-    ## Астра
-    renpy.image("astra calm",  ph_sp("АСТРА\nспокойная (плащ, посох)", "#6f93c4"))
-    renpy.image("astra lost",  ph_sp("АСТРА\nпотерянная", "#6f93c4"))
-    renpy.image("astra trem",  ph_sp("АСТРА\nдрожащие руки", "#6f93c4"))
+    ## Астра (арт: astra_lost переиспользуется для «дрожащих рук»)
+    renpy.image("astra calm",  "images/sprites/astra_calm.png")
+    renpy.image("astra lost",  "images/sprites/astra_lost.png")
+    renpy.image("astra trem",  "images/sprites/astra_lost.png")
 
     ## Нико
-    renpy.image("niko dark",    ph_sp("НИКО\nтёмная форма", "#8a4a4a"))
-    renpy.image("niko dark sly",ph_sp("НИКО\nтёмная — насмешка", "#8a4a4a"))
-    renpy.image("niko white",   ph_sp("НИКО\nбелая форма (очки)", "#d9d9d9"))
-    renpy.image("niko panic",   ph_sp("НИКО\nбелая — паника", "#d9d9d9"))
+    renpy.image("niko dark",    "images/sprites/niko_dark.png")
+    renpy.image("niko dark sly","images/sprites/niko_dark_sly.png")
+    renpy.image("niko white",   "images/sprites/niko_white.png")
+    renpy.image("niko panic",   "images/sprites/niko_panic.png")
 
     ## Второстепенные
     renpy.image("ilyvet", ph_sp("ИЛЬВЕТ\nстарейшина", "#b8b86a"))

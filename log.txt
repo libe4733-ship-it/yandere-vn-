@@ -1,0 +1,26 @@
+2026-12-09 12:41:07 UTC
+Linux-6.18.62-x86_64-with-glibc2.41
+Ren'Py 8.6.2.26112614
+
+Early init took 83 ms
+Loading error handling took 19 ms
+Loading script took 159 ms
+Loading save slot metadata took 14 ms
+Loading persistent took 1 ms
+Running init code took 39 ms
+Loading analysis data took 8 ms
+Analyze and compile ATL took 1 ms
+Reloading save slot metadata took 2 ms
+Backing up script files to '/home/appuser/.renpy/backups/thread_vn':
+Dump and make backups took 34 ms
+Cleaning cache took 0 ms
+Making clean stores took 0 ms
+Initial gc took 26 ms
+Creating interface object took 1 ms
+Init translation took 0 ms
+Cleaning stores took 0 ms
+Load screen analysis took 0 ms
+Analyze screens took 10 ms
+Save screen analysis took 14 ms
+Save pyanalysis took 0 ms
+Save bytecode took 29 ms
