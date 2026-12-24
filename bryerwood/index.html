@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Дело № 247 — короткая браузерная интерактивная новелла о Брайервуде.">
+  <title>Дело № 247 · Брайервуд</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <p class="eyebrow">Интерактивная новелла</p>
+      <h1>Дело № 247</h1>
+      <p class="subtitle">Брайервуд · прототип</p>
+    </header>
+
+    <section id="start-screen" class="panel start-panel" aria-labelledby="start-title">
+      <h2 id="start-title">Пациент и доктор</h2>
+      <p>Короткая история о первой встрече Эдварда Свитхарта и Эзры Уинтерборна. Ваши решения меняют доверие, улики и позицию Эдварда — и ведут к одному из четырёх финалов.</p>
+      <p class="warning"><strong>Предупреждение:</strong> психологическое насилие, принудительное лечение и насилие. Графичные сцены отсутствуют. Это художественная история, а не симулятор абьюза.</p>
+      <div class="start-actions">
+        <button id="start-button" class="primary" type="button">Начать дело</button>
+        <button id="continue-button" class="secondary" type="button" hidden>Продолжить дело</button>
+      </div>
+    </section>
+
+    <section id="game-screen" aria-label="Игровое поле" hidden>
+      <div class="panel stats" aria-label="Показатели истории">
+        <div>
+          <div class="stat-label"><span>Доверие</span><output id="trust-value">0</output></div>
+          <div class="track" aria-hidden="true"><div id="trust-bar" class="fill"></div></div>
+        </div>
+        <div>
+          <div class="stat-label"><span>Улики</span><output id="evidence-value">0</output></div>
+          <div class="track" aria-hidden="true"><div id="evidence-bar" class="fill"></div></div>
+        </div>
+        <div>
+          <div class="stat-label"><span>Позиция</span><output id="resolve-value">0</output></div>
+          <div class="track" aria-hidden="true"><div id="resolve-bar" class="fill"></div></div>
+        </div>
+      </div>
+
+      <div class="game-layout">
+        <article class="panel scene" aria-live="polite">
+          <p id="chapter-label" class="chapter"></p>
+          <h2 id="scene-title"></h2>
+          <div id="scene-text"></div>
+          <div id="choices"></div>
+        </article>
+
+        <aside class="sidebar">
+          <section class="panel side-panel" aria-labelledby="clues-title">
+            <h3 id="clues-title">Дело</h3>
+            <ul id="clues-list"></ul>
+          </section>
+          <section class="panel side-panel" aria-labelledby="history-title">
+            <h3 id="history-title">Журнал решений</h3>
+            <ol id="history-list"></ol>
+          </section>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="footer">Прогресс сохраняется в этом браузере · без внешних зависимостей</footer>
+  </main>
+
+  <script src="./story.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
